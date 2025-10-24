@@ -6,6 +6,8 @@ const dislikesButton = document.querySelector('.dislike');
 const timeInMilliseconds = document.getElementById('time');
 const date = new Date();
 
+timeInMilliseconds.textContent = date.getTime();
+
 const hobbiesList = [
   'Talking to my babe',
   'Coding',

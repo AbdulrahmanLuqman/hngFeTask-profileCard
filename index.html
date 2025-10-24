@@ -1,57 +1,84 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
     <title>Xenon's Profile Card</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
-    <article data-testid="test-profile-card">
-        <p id='time'></p>
-        <nav>
-            <a href="about.html">About</a>
-            <a href="contact.html">Contact</a>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="site">
+      <header class="site-header">
+        <div class="brand">
+          <img src="./assets/me.jpg" alt="avatar" />
+          <h1>Xenon</h1>
+        </div>
+        <nav class="nav">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
         </nav>
-        <div class='profile-card-with-bg'>
-            <img class='cloud-image' src='./assets/cloud-image.jpeg' alt='cloud-image' />
-            
-            <div class="profile">
-                <figure>
-                    <div class="img-border">
-                        <img data-testid="test-user-avatar" class='me' src='./assets/me.jpg' alt='me' />
-                    </div>
-                    <figcaption>
-                        <h2 data-testid="test-user-name" class='user-name'>Xenon</h2>
-                        <p data-testid="test-user-bio" class='user-bio'>Web Developer</p>
-                    </figcaption>
-                </figure>
+      </header>
+
+      <main class="layout">
+        <section class="profile-card" aria-label="profile card">
+            <span id="time"></span>
+          <div class="profile-top">
+            <div class="cover" aria-hidden="true"></div>
+            <div class="avatar-wrap">
+              <img
+                data-testid="test-user-avatar"
+                class="avatar"
+                src="./assets/me.jpg"
+                alt="Xenon avatar"
+              />
+              <div>
+                <div class="user-name" data-testid="test-user-name">Xenon</div>
+                <div class="user-bio" data-testid="test-user-bio">
+                  Web Developer
+                </div>
+              </div>
             </div>
-        </div>
+          </div>
 
-        <div data-testid="test-user-social-links" class='social-links'>
-            <a href="https://x.com/luqmanola60" target="_blank" rel="noopener noreferrer">
-                <img src="./assets/x-icon.png" alt="X icon">
+          <div data-testid="test-user-social-links" class="social-links">
+            <a
+              href="https://x.com/luqmanola60"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <img src="./assets/x-icon.png" alt="X icon" />
             </a>
-            <a href="https://github.com/AbdulrahmanLuqman/" target="_blank" rel="noopener noreferrer">
-                <img src="./assets/github.png" alt="GitHub icon">
+            <a
+              href="https://github.com/AbdulrahmanLuqman/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <img src="./assets/github.png" alt="GitHub icon" />
             </a>
-            <a href="https://www.linkedin.com/in/abdulrahman-luqman-80243a23a/" target="_blank" rel="noopener noreferrer">
-                <img src="./assets/linkedin.png" alt="LinkedIn icon">
+            <a
+              href="https://www.linkedin.com/in/abdulrahman-luqman-80243a23a/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <img src="./assets/linkedin.png" alt="LinkedIn icon" />
             </a>
-        </div>
+          </div>
 
-        <div>
-            <div class='buttons'>
-                <button class='btn hobbie' data-testid="test-user-hobbies">Hobbies</button>
-                <button class='btn dislike' data-testid="test-user-dislikes">Dislikes</button>
-            </div>
+          <div class="btns">
+            <button class="btn hobbie" data-testid="test-user-hobbies">
+              Hobbies
+            </button>
+            <button class="btn dislike" data-testid="test-user-dislikes">
+              Dislikes
+            </button>
+          </div>
 
-            <ul class="info">
-            </ul>
-        </div>
-    </article>
+          <ul class="info" aria-live="polite"></ul>
+        </section>
+      </main>
+    </div>
 
     <script src="./script.js"></script>
-</body>
+  </body>
 </html>
